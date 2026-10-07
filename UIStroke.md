@@ -11,3 +11,4 @@
 * UIStroke:Draw() _(not recommended as it is drawn automatically)_
 * UIStroke:GetCFrame()
 * UIStroke:GetScale()
+* UIStroke:Clone()
