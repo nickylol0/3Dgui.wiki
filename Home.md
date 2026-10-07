@@ -2,8 +2,8 @@
 includes all classes n stuff
 
 ## latest version:
-## _**Version 0.4.0**_
-## Adds TextBox / UIScale
+_**Version 0.4.0**_ 
+Adds TextBox / UIScale
 
 ## current added classes:
 TextBox
