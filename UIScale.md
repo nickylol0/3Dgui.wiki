@@ -7,3 +7,4 @@
 
 ### Functions:
 * UIScale:Draw() _(not recommended as it is empty)_
+* UIScale:Clone()
