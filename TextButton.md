@@ -14,8 +14,10 @@
 * TextButton.Name
 * TextButton.Interactable
 * TextButton.AutoButtonColor
+* TextButton.Activated
 * TextButton.ClassName _(read-only)_
 * TextButton.Selected _(read-only)_
+* TextButton.PrivateEvent _(not recommended to overwrite)_
 
 ### Functions:
 * TextButton:Draw() _(not recommended as it is drawn automatically)_
