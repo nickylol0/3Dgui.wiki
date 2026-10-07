@@ -20,3 +20,4 @@
 * TextBox:Draw() _(not recommended as it is drawn automatically)_
 * TextBox:GetCFrame()
 * TextBox:GetScale()
+* TextBox:Clone()
