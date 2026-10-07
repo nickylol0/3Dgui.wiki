@@ -4,7 +4,7 @@
 * TextBox.BackgroundColor3
 * TextBox.BackgroundTransparency
 * TextBox.TextColor3
-* TextBox.Color
+* TextBox.Text
 * TextBox.Size
 * TextBox.Position
 * TextBox.ZIndex
@@ -12,8 +12,9 @@
 * TextBox.TextSize
 * TextBox.Font
 * TextBox.Name
-* TextBox.ClassName _(read-only)_
+* TextBox.Visible
 * TextBox.Interactable
+* TextBox.ClassName _(read-only)_
 * TextBox.Selected _(read-only)_
 
 ### Functions:
