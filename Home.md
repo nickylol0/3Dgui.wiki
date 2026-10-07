@@ -17,4 +17,5 @@ Adds TextBox / UIScale
 
 # Functions:
 Module.new(className, parent)
+***
 _Makes a new object of the class name. Will reject if object of class does not exist._
