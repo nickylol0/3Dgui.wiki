@@ -6,14 +6,14 @@ _**Version 0.4.0**_
 Adds TextBox / UIScale
 
 ## current added classes:
-TextBox
-UIScale
-UIStroke
-Frame
-Button
-TextButton
-TextLabel
-ScrollingFrame
+* TextBox
+* UIScale
+* UIStroke
+* Frame
+* Button
+* TextButton
+* TextLabel
+* ScrollingFrame
 
 # Functions:
 Module.new(className, parent)
